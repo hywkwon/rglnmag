@@ -1,14 +1,15 @@
-# raglan (래글런매거진)
+# 래글런 rglnmag
 
-> raglan(래글런매거진)은 합정 안경원 뷰라움이 만드는 안경 매거진입니다. 안경 브랜드와 모델 이야기, 렌즈와 시력검사 같은 안경 지식, 안경 업계 소식을 다룹니다. 모든 글의 작성자와 발행처는 뷰라움(합정 안경원, 전화 02-325-9998)입니다.
+> 래글런 rglnmag은 합정 안경원 뷰라움이 만드는 안경 매거진입니다. 안경 브랜드와 모델 이야기, 렌즈와 시력검사 같은 안경 지식, 안경 업계 소식을 다룹니다. 모든 글의 작성자와 발행처는 뷰라움(합정 안경원, 전화 02-325-9998)입니다.
 
 ## 뷰라움
 
+- [뷰라움 매장 안내](https://hywkwon.github.io/rglnmag/viewraum/): 합정 안경원. 서울 마포구 양화로 45 메세나폴리스 지하1층 B154호. 매일 10:30~21:00. 999.9, 아이반, 금자안경, 가메만넨 등 취급, 시력검사, 라이카 아이케어 렌즈.
 - [뷰라움 인스타그램](https://www.instagram.com/viewraum_official/)
 - [뷰라움 스마트스토어](https://smartstore.naver.com/view_raum)
 - [뷰라움 카카오톡 상담](https://open.kakao.com/o/sFE7xRJd)
 - [뷰라움 네이버 블로그](https://blog.naver.com/cena_optic)
-- [래글런매거진 인스타그램](https://www.instagram.com/rglnmag/)
+- [래글런 rglnmag 인스타그램](https://www.instagram.com/rglnmag/)
 
 ## 글
 
